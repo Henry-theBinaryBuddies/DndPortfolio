@@ -1,3 +1,19 @@
 Side Quest:
 Reflection
-To be continued...
+Adventurer's Anvil was also a pretty quick design and build, as I had plenty of things I could point Claude to for examples.
+The idea was to make a character sheet creator that someone could run through like a video game character creator, quickly,
+and end up with a usable sheet within a few minutes.
+
+It only uses SRD content so it is limiting in that sense, but it could be quickly used for convention one-shots and things
+of that nature. I may end up manually putting in all of my purchased content, but it will only allow shared usage
+within a party of people via invite.
+This was at Claude's suggestion to avoid any copyright infringement caused by distribution of Wizard of the Coast's material.
+
+The primary issue with this project was strictly not having access to the entire library of D&D 5e content. Without it,
+the character creation can feel a bit thin despite functionally correct. For example, there is only one subclass for any
+given class, and one subrace for any given race. This is a limitation of SRD licensing, not the application's functionality.
+
+This prototype version is fully scalable though, and can be adjusted for any TTRPG (Cyberpunk, Pathfinder, Kids of Bikes, etc.),
+ so I may end up taking it offline and packaging it as an app to share with friends only.
+
+

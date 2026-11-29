@@ -1,3 +1,12 @@
 Side Quest:
 Reflection
-To be continued...
+Scenic Sorcerer was a light weight, probably low ambition project when all was said and done.
+I ended up launching it without the full implementation because the moonshot VTT Tome & Tile has some dependencies
+on it. Overall, it was an incredibly easy build, and went very quickly. Realistically I maybe spent about 8 hours
+total in getting it this far.
+
+It fully supports fast battlemap creation, which is its primary function. Things that are left on the back burner
+include world map creation, UI aesthetic improvements, and more vtt export support. That being said, this in combination with Chronomancer and
+Creature Cauldron are the artifacts I'm most likely to use most frequently.
+
+No real pain points with this artifact, it was a relatively simple ask and the prompting was focused and well planned.
