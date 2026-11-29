@@ -1,6 +1,3 @@
-Artifact 2:
-Reflection
-
 Made some ambitious choices with this one.
 I had no experience with Python, the discord api,
 hosting a bot, or building something at this scale where live testing required

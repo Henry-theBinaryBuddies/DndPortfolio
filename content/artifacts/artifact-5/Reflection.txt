@@ -1,5 +1,3 @@
-Reflection
-
 Week 1:
 
 This week was mostly planning and delegation. Since we didn't get started on building until more than halfway through the week we didn't resolve most of Milestone 0 issues.

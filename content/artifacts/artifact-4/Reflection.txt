@@ -1,5 +1,3 @@
-Artifact 4:
-Reflection
 I owned the audio, video, and screen share for CouchCrew.
 We had to redesign for few reasons, the first being Daily.co hosting
 required a credit card on file. The second was that Jitsi's free

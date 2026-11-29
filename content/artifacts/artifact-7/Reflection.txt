@@ -1,5 +1,3 @@
-SIDE QUEST:
-Reflection
 Another ambitious project. Overall, this was a test in hardware and the limitations of
 what kind of 3d blender models codex and Claude code are capable of generating. This wasn't
 a perfect success, but it will be something to iteratively improve with time.
