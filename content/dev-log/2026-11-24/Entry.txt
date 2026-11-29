@@ -1,0 +1,7 @@
+Artifact 5 (Tome & Tile):
+
+I merged Adrian's device handling (#86). His track management (#88) had gone red in CI, and not from his own files: John's video panel had merged in the meantime and no longer compiled against the interface changes in Adrian's pull request. Claude reproduced the five type errors locally, and I asked Adrian to fix them inside his pull request, since the new fields did not exist on main until his work landed.
+
+Then I started Milestone 3. Claude drafted a plan from the milestone list and filed it as twenty issues (#94 to #113): the contract additions first, then the mock server, the rules (saving throws, damage and healing, conditions with round timers), the server (abilities changing hit points, GM undo, encounters), health rings on the map, the Creature Cauldron importer for Adrian, and six web screens for John. The first one was a decision record, ADR 0015, on where the Creature Cauldron import runs: inside the server, as a pure library Adrian owns, so the server never has to call out to another program. A dependency check enforces that the importer stays pure. It merged the same evening.
+
+I also had Adventurer's Anvil design a set of SRD character sheets against our contracts, so we would have real imported characters to test with instead of hand-written ones.

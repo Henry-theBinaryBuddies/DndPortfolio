@@ -1,0 +1,3 @@
+Artifact 5 (Tome & Tile):
+
+A quiet day. In the evening I had Claude start the real server and the web app from main so I could demo the site: the pregenerated party and the monsters on the map with their name labels and health rings, rolling dice in chat, and attacking with the character sheet.

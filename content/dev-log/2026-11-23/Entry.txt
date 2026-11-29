@@ -1,0 +1,3 @@
+Artifact 5 (Tome & Tile):
+
+A short Sunday. John and Adrian had pushed new work over the weekend, so I had Claude list every open pull request and where each one stood. Three were still waiting on their authors: John's map picking (#91), which I had sent back for a bug where reopening the character sheet forgot the targets you had picked, and Adrian's two media pull requests (#86 for camera and microphone devices, #88 for tracks). Nothing could merge until they answered the reviews, so I left them for the week.
