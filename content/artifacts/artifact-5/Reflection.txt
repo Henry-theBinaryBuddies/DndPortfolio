@@ -30,6 +30,7 @@ start merging the pieces of other artifacts into the moonshot, and afterward sho
 Primary Resolved issue: Merged the map follow-up, Upload state and Character sheet work.
 
 Week 3:
+
 This was the strongest week of the project so far: Milestone 2 closed on time, about two-thirds of Milestone 3 is done, and Milestone 4 is planned.
 
 Rules Contracts Resolved: saves, damage and healing, conditions with times.
@@ -40,3 +41,22 @@ Imports: Anvil characters and Creature Cauldron files.
 A code audit found a bug where a user could make unlimited attacks in one action, and hidden monsters were leaking information to players.
 The mock server matches the real one, and tests have ballooned from 966 to 1117, but all are passing. Milestone 4 is filed and it's sign-plan
 is written up as ADR 0017.
+
+Week 4:
+
+The finish line is nearly within sight. This week Tome & Tile went from features that only worked locally to a live site at tt.creaturecauldron.com.
+We finished Milestone 3, and built out most of Milestone 4:
+
+- invite-link sign-in
+
+- 3d dice
+
+- spell effects
+
+- and demo campaign with map, portraits, and monsters:
+https://tt.creaturecauldron.com/#invite=4YM9itddZf6V_8cr7E1VvzWIGxOLoMh4ZOB2BbCuVfw
+
+We did hands-on play testing which resulted in new planel layout and grid launcher fixes. Wednesday's deploy turned up a fe snags, all now
+written into the run book. Saturday's dry run of the live checklist passed every check that could run locally.
+
+
