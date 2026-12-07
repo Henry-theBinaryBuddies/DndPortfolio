@@ -1,0 +1,3 @@
+Artifact 5 (Tome & Tile):
+
+A short Sunday, before the team meets for the live check. I pushed the two branches from Saturday's dry run, and Claude opened them as pull requests: the checklist fixes (#205) and the Undo note fix (#206), which asks John to review it because it is in his part of the code. After all four checks passed on #205, I had Claude merge it with the admin bypass we use, since it had no review yet, so the checklist we follow matches what the app does. #206 is still waiting on John, and #203 is approved but not merged; the live site will not change until we redeploy the front end after both are in.
