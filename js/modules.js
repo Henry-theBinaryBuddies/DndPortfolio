@@ -784,6 +784,29 @@ function updateModuleLinks (card) {
     docLink.rel = "";
   }
 
+  /*
+    Only cards with a demo video show this link.
+  */
+  const videoNote = card.dataset.videoUrl;
+
+
+  const videoLink =
+    moduleOverlay.querySelector(
+      "#video_link"
+    );
+
+  if (videoNote) {
+    videoLink.href = videoNote;
+    videoLink.target = "_blank";
+    videoLink.rel = "noopener noreferrer";
+    videoLink.hidden = false;
+  } else {
+    videoLink.href = "#";
+    videoLink.target = "";
+    videoLink.rel = "";
+    videoLink.hidden = true;
+  }
+
 }
 
 
