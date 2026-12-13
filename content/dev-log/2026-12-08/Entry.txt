@@ -1,0 +1,7 @@
+Artifact 5 (Tome & Tile):
+
+Tuesday was quiet on my side. The two background workflows Claude had started on Monday evening kept running. One was building the server side of the issues that needed new messages. The other was a second, independent check of the nine branches that needed no change to the contracts (the shared message definitions between the server and the app).
+
+In the afternoon the touchpad investigation from Monday, which had stalled, finished on its own. It found nothing new: only the map cancels a pinch, every resize saved the squeezed panel sizes for good, and at 200% zoom the window counts as a phone and switches to phone tabs, which had no Reset layout button. The branch Claude's build had already made for #224 covers all three, so nothing changed because of the report.
+
+That evening John opened a pull request (#228) for the mirrored cameras from Sunday's check (#213). Each person now sees their own camera tile as a mirror, like in Zoom or Meet, while other people's tiles and a phone's back camera are never mirrored. He tested his own tile on the live site and asked Adrian or me to check on a call how it looks from the other side, and Adrian to confirm a phone's back camera is not mirrored.
