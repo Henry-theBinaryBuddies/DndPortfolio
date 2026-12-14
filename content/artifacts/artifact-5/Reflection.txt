@@ -59,4 +59,42 @@ https://tt.creaturecauldron.com/#invite=4YM9itddZf6V_8cr7E1VvzWIGxOLoMh4ZOB2BbCu
 We did hands-on play testing which resulted in new planel layout and grid launcher fixes. Wednesday's deploy turned up a fe snags, all now
 written into the run book. Saturday's dry run of the live checklist passed every check that could run locally.
 
+Week 5, final submission:
+It was the busiest and most successful week of the project. It started from the problems found in Sunday's live check: players saw no turn
+order when a hidden monster was in a fight, dropped connections went unnoticed, and spells ignored target limits. It ended with all of those fixed, deployed and demoed.
 
+The build: Claude built everything planned in parallel workflows, with an adversarial reviewer for each change:
+
+hidden combatants
+
+turn-only movement
+
+a server heartbeat
+
+spell target limits with up-casting
+
+pings and arrow-key moves
+
+faster dice, a clearer attack effect, and sound effects
+
+Teamwork:
+John and Adrian contributed real fixes alongside it:
+
+camera mirroring, chat styling, spell slots on the sheet, LiveKit tuning and error details.
+
+When John's work duplicated ours, we used his.
+
+What didn't land:
+walls and GM music were deliberately left until after the class.
+
+A few checks still need real people and phones (the airplane-mode reconnect and the real-device call), and some draft demo docs and issues need closing.
+
+The future of the project:
+
+Tome & Tile: it's now a personal project rather than a class one.
+
+Next big feature: walls, movement-blocking first (feasible, needs a grid path search), then sight (harder, because it clashes with hidden combatants).
+
+After that: GM music, map and GM layers, and drag-and-drop images.
+
+Folding in Adventurer Anvil: its accounts and campaigns move into Tome & Tile.
