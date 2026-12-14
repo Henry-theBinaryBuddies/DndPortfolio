@@ -60,6 +60,7 @@ We did hands-on play testing which resulted in new planel layout and grid launch
 written into the run book. Saturday's dry run of the live checklist passed every check that could run locally.
 
 Week 5, final submission:
+
 It was the busiest and most successful week of the project. It started from the problems found in Sunday's live check: players saw no turn
 order when a hidden monster was in a fight, dropped connections went unnoticed, and spells ignored target limits. It ended with all of those fixed, deployed and demoed.
 
